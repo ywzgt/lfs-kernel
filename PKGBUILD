@@ -2,7 +2,7 @@
 
 major=6
 minor=1
-subpatch=.196
+subpatch=.197
 
 pkgver=${major}.${minor}${subpatch}
 PKGbase=linux
